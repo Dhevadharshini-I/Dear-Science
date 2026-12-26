@@ -26,44 +26,6 @@ Built with [Bolt](https://bolt.new).
 | Auth and database | Supabase (Auth, Postgres, Row Level Security) |
 | AI | Google Gemini, called from a Supabase Edge Function |
 
-## Getting started
-
-You need Node.js (20.19+ or 22.12+), a Supabase project and a Gemini API key.
-
-1. Clone and install:
-
-   ```bash
-   git clone https://github.com/Dhevadharshini-I/Dear-Science.git
-   cd Dear-Science
-   npm install
-   ```
-
-2. Create a `.env` file in the project root:
-
-   ```
-   VITE_SUPABASE_URL=your-project-url
-   VITE_SUPABASE_ANON_KEY=your-anon-key
-   ```
-
-3. Run `supabase_setup.sql` in the Supabase SQL Editor.
-
-4. In Supabase Auth settings, turn off email confirmation. Usernames are mapped to placeholder email addresses that cannot receive mail.
-
-5. Add your Gemini key and deploy the function with the Supabase CLI:
-
-   ```bash
-   supabase login
-   supabase link --project-ref your-project-ref
-   supabase secrets set GEMINI_API_KEY=your-key
-   supabase functions deploy gemini-chat
-   ```
-
-6. Start the app:
-
-   ```bash
-   npm run dev
-   ```
-
 ## Project structure
 
 ```
